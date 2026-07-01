@@ -1,0 +1,86 @@
+canonical_identifier: bkk:krp/KR6s0060/K/v1
+canonical_location: https://kanripo.org/bkk/KR6s0060/K/v1
+canonical_set:
+  identifier: bkk:charset/cjk-v1
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+metadata:
+  title: 御製緣識
+  identifiers:
+    krp: KR6s0060
+    cbeta: K35n1261
+    cbeta_old_id: K35n1261
+    authorityid: CA0003899
+    json_key: K1261
+  source:
+    repository: cbeta
+    path: /home/chris/src/xml-p5/K/K35/K35n1261.xml
+    old_id: K35n1261
+  edition:
+    short: K
+assets:
+  parts:
+  - {seq: 0, filename: KR6s0060_000-K.yaml, hash: 'sha256:b1fb8ba4f0c4b60d96e49d75ae425bca53712206be3e1b04f4b3b586340e308e'}
+  - {seq: 1, filename: KR6s0060_001-K.yaml, hash: 'sha256:9e269304cdafd45fb5aceb67edd03fb804417933afdb703f5d39d9632a68eb22'}
+  - {seq: 2, filename: KR6s0060_002-K.yaml, hash: 'sha256:49c81649093ba288849bc82f03bdb48de654553246241a5bb781f90dd9d93ca6'}
+  - {seq: 3, filename: KR6s0060_003-K.yaml, hash: 'sha256:640b1a1e7fb6b96e225508c8ebc91c4a0e65d97eea9a3cd9e1df19f8df31ec76'}
+  - {seq: 4, filename: KR6s0060_004-K.yaml, hash: 'sha256:69b821ce914e761eb162c203a508d6549a7a9b77c991b45499e9d1d8cb5da385'}
+  - {seq: 5, filename: KR6s0060_005-K.yaml, hash: 'sha256:70339f297629eeb7cbedfb1b853193cb5bddf736ae44342b2fa4d157fea2ea45'}
+  markers:
+  - {seq: 0, role: markers, filename: assets/KR6s0060_000-K.markers.yaml, hash: 'sha256:1cdecbfb3a676ffcf5dff65227600ffa8be1de4786a1807fec6066a8811e45dc'}
+  - {seq: 1, role: markers, filename: assets/KR6s0060_001-K.markers.yaml, hash: 'sha256:6636e41f1fe51011fd2df0bdd408db8b331536d009bc0f56b939d5b82b7de73e'}
+  - {seq: 2, role: markers, filename: assets/KR6s0060_002-K.markers.yaml, hash: 'sha256:0bf0e833b5faff2269137850e4338fbd470e827a0e28bd55542e88711a0cd433'}
+  - {seq: 3, role: markers, filename: assets/KR6s0060_003-K.markers.yaml, hash: 'sha256:6449e84e0824fc58a0bb298dbdf4622a797cabd4f295356bd72d1a83dbc6e787'}
+  - {seq: 4, role: markers, filename: assets/KR6s0060_004-K.markers.yaml, hash: 'sha256:b328ac00b734a4ee69234152edaf55e6a9eefc0237c6563fe87594cb20fe0d57'}
+  - {seq: 5, role: markers, filename: assets/KR6s0060_005-K.markers.yaml, hash: 'sha256:7d691014cfa19e4884a9b6d34e66d5795ef8e74122716fdd917eafa6e64afb67'}
+table_of_contents:
+- ref:
+    seq: 1
+    marker_id: KR6s0060_K_001-juan-start
+    span:
+    - body
+    - 0
+    - 2439
+  label: 御製緣識卷第一
+  type: juan
+  level: 1
+- ref:
+    seq: 2
+    marker_id: KR6s0060_K_002-juan-start
+    span:
+    - body
+    - 0
+    - 3223
+  label: 御製緣識卷第二
+  type: juan
+  level: 1
+- ref:
+    seq: 3
+    marker_id: KR6s0060_K_003-juan-start
+    span:
+    - body
+    - 0
+    - 4597
+  label: 御製緣識卷第三
+  type: juan
+  level: 1
+- ref:
+    seq: 4
+    marker_id: KR6s0060_K_004-juan-start
+    span:
+    - body
+    - 0
+    - 2866
+  label: 御製緣識卷第四
+  type: juan
+  level: 1
+- ref:
+    seq: 5
+    marker_id: KR6s0060_K_005-juan-start
+    span:
+    - body
+    - 0
+    - 4442
+  label: 御製緣識卷第五
+  type: juan
+  level: 1
+hash: sha256:9562c521ace57cbec6a7d6073f53cb93ea22d46a8304ffd3d6621e1f003a20ed
